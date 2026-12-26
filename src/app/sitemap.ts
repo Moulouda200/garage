@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+export const revalidate = false;
 import type { MetadataRoute } from "next";
 
 const siteUrl = "https://algerie-by-saleh.pages.dev"; // ← ton URL actuelle
